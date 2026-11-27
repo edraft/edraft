@@ -8,6 +8,7 @@ Nur Organisations- und öffentliche Repos eintragen, nie private Repos unter edr
 """
 
 import sys
+from hashlib import sha1
 from html import escape
 from pathlib import Path
 
@@ -130,14 +131,20 @@ PUBLIC = [
 
 
 class Page:
-    def __init__(self, themed):
+    def __init__(self, repo, themed):
+        self.repo = repo
         self.themed = themed  # GitHub wählt per <picture> hell/dunkel; Gitea bekommt immer "dark"
 
+    def src(self, file):
+        """Inhalts-Hash an der URL: Gitea liegt hinter Cloudflare, das Bilder sonst 6 Stunden alt ausliefert."""
+        digest = sha1((self.repo / "assets" / file).read_bytes()).hexdigest()[:8]
+        return f"assets/{file}?v={digest}"
+
     def image(self, name, alt, extra=""):
-        img = f'<img src="assets/{name}-dark.svg" alt="{escape(alt)}"{extra}>'
+        img = f'<img src="{self.src(f"{name}-dark.svg")}" alt="{escape(alt)}"{extra}>'
         if not self.themed:
             return img
-        return (f'<picture><source media="(prefers-color-scheme: light)" srcset="assets/{name}-light.svg">'
+        return (f'<picture><source media="(prefers-color-scheme: light)" srcset="{self.src(f"{name}-light.svg")}">'
                 f'{img}</picture>')
 
     def tile(self, item, width):
@@ -218,9 +225,10 @@ The biggest ones live in private repositories {where}, so their links need acces
 
 
 def main():
-    (ROOT / "README.md").write_text(Page(True).render(), encoding="utf-8")
+    (ROOT / "README.md").write_text(Page(ROOT, True).render(), encoding="utf-8")
     if len(sys.argv) > 1:
-        (Path(sys.argv[1]) / "README.md").write_text(Page(False).render(), encoding="utf-8")
+        gitea = Path(sys.argv[1])
+        (gitea / "README.md").write_text(Page(gitea, False).render(), encoding="utf-8")
 
 
 if __name__ == "__main__":
