@@ -97,7 +97,7 @@ CHIPS = {"private": "PRIVATE", "volunteer": "VOLUNTEER"}
 
 # Datei in scripts/logos -> fester Grund, wenn das Logo nur auf hell bzw. dunkel lesbar ist
 LOGOS = {
-    "123erfasst.png": "light", "taverne.png": "dark", "maxlan.png": "light", "headless-bigband.png": "dark",
+    "123erfasst.png": None, "taverne.png": "dark", "maxlan.png": None, "headless-bigband.png": "dark",
     "area49.svg": "dark", "objektpflege-haren.png": None, "lucon-systems.png": None, "bbs-meppen": None,
 }
 
@@ -249,9 +249,14 @@ def chip(theme, label):
 def logo(theme, file, ground):
     c = THEMES[ground or theme]
     w, h = 220, 110
-    if (ROOT / "scripts" / "logos" / file).exists():
+    source = ROOT / "scripts" / "logos" / file
+    # "<name>-dark.png": Variante mit heller Schrift für den dunklen Grund
+    variant = source.with_name(f"{source.stem}-dark{source.suffix}")
+    if (ground or theme) == "dark" and variant.exists():
+        source = variant
+    if source.exists():
         mime = "image/svg+xml" if file.endswith(".svg") else "image/png"
-        data = base64.b64encode((ROOT / "scripts" / "logos" / file).read_bytes()).decode()
+        data = base64.b64encode(source.read_bytes()).decode()
         inner = (f'<image href="data:{mime};base64,{data}" x="24" y="16" width="{w - 48}" height="{h - 32}" '
                  f'preserveAspectRatio="xMidYMid meet"/>')
     else:  # ohne Logo: Name als Schriftzug, wie auf der Webseite
