@@ -18,12 +18,12 @@
 
 <table>
 <tr>
-<td width="50%" align="center" valign="top">
+<td width="423" align="center" valign="top">
 <a href="https://123erfasst.de/"><picture><source media="(prefers-color-scheme: light)" srcset="assets/logo-123erfasst-light.svg"><img src="assets/logo-123erfasst-dark.svg" alt="123erfasst" width="220"></picture></a><br>
 <b><a href="https://123erfasst.de/">123erfasst</a></b>
 <br><sub><b>Full-stack developer</b><br>since Aug 2022</sub>
 </td>
-<td width="50%" align="center" valign="top">
+<td width="423" align="center" valign="top">
 <a href="https://taverne-der-welten.de/"><picture><source media="(prefers-color-scheme: light)" srcset="assets/logo-taverne-light.svg"><img src="assets/logo-taverne-dark.svg" alt="Taverne der Welten" width="220"></picture></a><br>
 <b><a href="https://taverne-der-welten.de/">Taverne der Welten</a></b>
 <br><picture><source media="(prefers-color-scheme: light)" srcset="assets/chip-volunteer-light.svg"><img src="assets/chip-volunteer-dark.svg" alt="volunteer" height="18"></picture>
@@ -37,21 +37,21 @@
 
 <table>
 <tr>
-<td width="33%" align="center" valign="top">
+<td width="282" align="center" valign="top">
 <a href="https://www.maxlan.de/"><picture><source media="(prefers-color-scheme: light)" srcset="assets/logo-maxlan-light.svg"><img src="assets/logo-maxlan-dark.svg" alt="Maxlan e.V." width="220"></picture></a><br>
 <b><a href="https://www.maxlan.de/">Maxlan e.V.</a></b>
 <br><picture><source media="(prefers-color-scheme: light)" srcset="assets/chip-volunteer-light.svg"><img src="assets/chip-volunteer-dark.svg" alt="volunteer" height="18"></picture>
 <br><sub><b>Organizer, administrator &amp; full-stack developer</b><br>2018 – Sep 2025</sub>
 <br><sub>Technical and organizational support for LAN events.</sub>
 </td>
-<td width="33%" align="center" valign="top">
+<td width="282" align="center" valign="top">
 <a href="http://headless-bigband.de/"><picture><source media="(prefers-color-scheme: light)" srcset="assets/logo-headless-bigband-light.svg"><img src="assets/logo-headless-bigband-dark.svg" alt="Bigband Headless e.V." width="220"></picture></a><br>
 <b><a href="http://headless-bigband.de/">Bigband Headless e.V.</a></b>
 <br><picture><source media="(prefers-color-scheme: light)" srcset="assets/chip-volunteer-light.svg"><img src="assets/chip-volunteer-dark.svg" alt="volunteer" height="18"></picture>
 <br><sub><b>Web designer</b><br>Nov 2019 – Feb 2025</sub>
 <br><sub>Modernized the band’s web presence and optimized internal processes via network infrastructure.</sub>
 </td>
-<td width="33%" align="center" valign="top">
+<td width="282" align="center" valign="top">
 <a href="https://www.area49-shop.de/"><picture><source media="(prefers-color-scheme: light)" srcset="assets/logo-area49-light.svg"><img src="assets/logo-area49-dark.svg" alt="Area49" width="220"></picture></a><br>
 <b><a href="https://www.area49-shop.de/">Area49</a></b>
 <br><picture><source media="(prefers-color-scheme: light)" srcset="assets/chip-volunteer-light.svg"><img src="assets/chip-volunteer-dark.svg" alt="volunteer" height="18"></picture>
@@ -60,18 +60,18 @@
 </td>
 </tr>
 <tr>
-<td width="33%" align="center" valign="top">
+<td width="282" align="center" valign="top">
 <a href="https://objektpflege-haren.de/"><picture><source media="(prefers-color-scheme: light)" srcset="assets/logo-objektpflege-haren-light.svg"><img src="assets/logo-objektpflege-haren-dark.svg" alt="Objektpflege Haren" width="220"></picture></a><br>
 <b><a href="https://objektpflege-haren.de/">Objektpflege Haren</a></b>
 <br><picture><source media="(prefers-color-scheme: light)" srcset="assets/chip-volunteer-light.svg"><img src="assets/chip-volunteer-dark.svg" alt="volunteer" height="18"></picture>
 <br><sub><b>Web designer &amp; administrator</b><br>Sep 2023 – Nov 2024</sub>
 </td>
-<td width="33%" align="center" valign="top">
+<td width="282" align="center" valign="top">
 <a href="https://lucon-systems.de/"><picture><source media="(prefers-color-scheme: light)" srcset="assets/logo-lucon-systems-light.svg"><img src="assets/logo-lucon-systems-dark.svg" alt="Lucon Systems" width="220"></picture></a><br>
 <b><a href="https://lucon-systems.de/">Lucon Systems</a></b>
 <br><sub><b>Apprenticeship as IT specialist for application development</b><br>2019 – 2022</sub>
 </td>
-<td width="33%" align="center" valign="top">
+<td width="282" align="center" valign="top">
 <a href="https://www.bbs-meppen.de/"><picture><source media="(prefers-color-scheme: light)" srcset="assets/logo-bbs-meppen-light.svg"><img src="assets/logo-bbs-meppen-dark.svg" alt="BBS Meppen" width="220"></picture></a><br>
 <b><a href="https://www.bbs-meppen.de/">BBS Meppen</a></b>
 <br><sub><b>Training as information technology assistant</b><br>2017 – 2019</sub>

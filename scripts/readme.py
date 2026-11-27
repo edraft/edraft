@@ -154,7 +154,8 @@ class Page:
 
     def tiles(self, items, columns):
         rows = [items[i:i + columns] for i in range(0, len(items), columns)]
-        width = f"{100 // columns}%"
+        # Pixel statt Prozent: GitHub-Tabellen sind nur so breit wie ihr Inhalt, 846 px = volle Profilbreite
+        width = 846 // columns
         body = "\n".join("<tr>\n" + "\n".join(self.tile(i, width) for i in row) + "\n</tr>" for row in rows)
         return f"<table>\n{body}\n</table>"
 
