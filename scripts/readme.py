@@ -3,7 +3,7 @@
 
     python3 scripts/readme.py [gitea-profile-repo]
 
-Beide Profile haben denselben Inhalt. Aufbau wie die Webseite: Terminal, Tätigkeiten, Projekte.
+Beide Profile haben denselben Inhalt, nur verlinkt jedes auf das jeweils andere. Aufbau wie die Webseite: Terminal, Tätigkeiten, Projekte.
 Nur Organisations- und öffentliche Repos eintragen, nie private Repos unter edraft/.
 """
 
@@ -171,8 +171,14 @@ class Page:
         return "<table>\n" + "\n".join(rows) + "\n</table>"
 
     def render(self):
+        # Kein Link auf sich selbst: GitHub verweist auf Gitea, Gitea auf GitHub
+        own, other = ("github", "git") if self.themed else ("git", "github")
         pills = "\n".join(f'  <a href="{url}">{self.image(f"link-{key}", alt, " height=\"28\"")}</a>'
-                          for key, (url, alt) in LINKS.items())
+                          for key, (url, alt) in LINKS.items() if key != own)
+        url = LINKS[other][0]
+        intro = "Most of my code lives on my own Gitea" if self.themed else "You can also find me on GitHub"
+        crosslink = f'{intro}: <a href="{url}"><b>{url.removeprefix("https://")}</b></a>'
+        where = f"on [my Gitea]({ME})" if self.themed else "here"
         public = "\n".join(f"- **{group}:** " + " · ".join(f"[{n}]({u})" for n, u in repos)
                            for group, repos in PUBLIC)
         return f'''<p align="center">
@@ -182,6 +188,8 @@ class Page:
 <p align="center">
 {pills}
 </p>
+
+<p align="center">{crosslink}</p>
 
 <h2 align="center">Activities</h2>
 
@@ -195,7 +203,7 @@ class Page:
 
 <h2 align="center">Projects</h2>
 
-The biggest ones live in private repositories on [my Gitea]({ME}), so their links need access.
+The biggest ones live in private repositories {where}, so their links need access.
 
 {self.projects(PROJECTS)}
 

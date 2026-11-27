@@ -5,12 +5,13 @@
 <p align="center">
   <a href="https://sh-edraft.de"><picture><source media="(prefers-color-scheme: light)" srcset="assets/link-web-light.svg"><img src="assets/link-web-dark.svg" alt="sh-edraft.de" height="28"></picture></a>
   <a href="https://git.sh-edraft.de/edraft"><picture><source media="(prefers-color-scheme: light)" srcset="assets/link-git-light.svg"><img src="assets/link-git-dark.svg" alt="git.sh-edraft.de" height="28"></picture></a>
-  <a href="https://github.com/edraft"><picture><source media="(prefers-color-scheme: light)" srcset="assets/link-github-light.svg"><img src="assets/link-github-dark.svg" alt="GitHub" height="28"></picture></a>
   <a href="https://r.sh-edraft.de/discord"><picture><source media="(prefers-color-scheme: light)" srcset="assets/link-discord-light.svg"><img src="assets/link-discord-dark.svg" alt="Discord" height="28"></picture></a>
   <a href="https://www.linkedin.com/in/sven-heidemann/"><picture><source media="(prefers-color-scheme: light)" srcset="assets/link-linkedin-light.svg"><img src="assets/link-linkedin-dark.svg" alt="LinkedIn" height="28"></picture></a>
   <a href="https://www.xing.com/profile/Sven_Heidemann15"><picture><source media="(prefers-color-scheme: light)" srcset="assets/link-xing-light.svg"><img src="assets/link-xing-dark.svg" alt="XING" height="28"></picture></a>
   <a href="mailto:sven.heidemann@sh-edraft.de"><picture><source media="(prefers-color-scheme: light)" srcset="assets/link-mail-light.svg"><img src="assets/link-mail-dark.svg" alt="E-Mail" height="28"></picture></a>
 </p>
+
+<p align="center">Most of my code lives on my own Gitea: <a href="https://git.sh-edraft.de/edraft"><b>git.sh-edraft.de/edraft</b></a></p>
 
 <h2 align="center">Activities</h2>
 
